@@ -58,4 +58,3 @@ O gráfico de resumo do **SHAP** indicou maior impacto global das variáveis tra
 
 * Estruturei o pré-processamento com `ColumnTransformer` dentro de `Pipeline` aplicando `StandardScaler` especificamente em `Time` e `Amount_log` após a divisão estratificada.
 * Comparei explicitamente o efeito de alterar o limiar de `0,5` para `0,3` tanto no Random Forest quanto no XGBoost, documentando o impacto no F1 e nos falsos positivos.
-* *[Opcional: adicione aqui se você testou undersampling/oversampling, alterou a grade do `GridSearchCV` ou criou novas variáveis].*
